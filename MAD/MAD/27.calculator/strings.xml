@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">27Calculator</string>
+    <string name="num1_hint">Enter first number</string>
+    <string name="num2_hint">Enter second number</string>
+    <string name="add">+</string>
+    <string name="sub">-</string>
+    <string name="mul">*</string>
+    <string name="div">/</string>
+    <string name="result_text">Result: %1$s</string>
+    <string name="empty_error">Please enter both numbers</string>
+    <string name="div_zero_error">Cannot divide by zero</string>
+</resources>
